@@ -1,0 +1,171 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  background: #f4f4f4;
+}
+nav {
+  background: #333;
+  color: #fff;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav .user-info {
+  font-weight: bold;
+}
+
+.main-nav {
+  background-color: #222;
+  padding: 10px;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.main-nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.sub-nav {
+  background-color: #444;
+  padding: 8px;
+}
+
+.sub-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.sub-nav a {
+  color: #ddd;
+  text-decoration: none;
+}
+.sub-nav a:hover {
+  color: #fff;
+}
+.container {
+  max-width: 800px;
+  margin: 2rem auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.suggestions, .history, .answers {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+.magic-ball {
+  width: 200px;
+  height: 200px;
+  margin: 2rem auto;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #000, #333);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 2rem;
+  font-weight: bold;
+}
+.question-input {
+  margin-top: 1rem;
+}
+footer {
+  background: #333;
+  color: #fff;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+#history {
+  display: grid;
+  gap: 8px;
+}
+
+.history-header, .history-card {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 0.5fr;
+  gap: 10px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+
+.history-header {
+  background-color: #333;
+  color: #fff;
+  font-weight: bold;
+}
+
+.history-card {
+  background-color: #f9f9f9;
+}
+
+.history-question {
+  font-weight: bold;
+}
+
+.history-answer {
+  color: #0077cc;
+}
+
+.history-date {
+  font-size: 0.9em;
+  color: #555;
+}
+
+.delete-btn {
+  background-color: #381891;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #755fda;
+}
+
+#responses {
+  margin-top: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.responses-header {
+  display: flex;
+  justify-content: space-between;
+  background-color: #333;
+  color: #fff;
+  font-weight: bold;
+  padding: 8px 12px;
+}
+
+.responses-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  border-bottom: 1px solid #eee;
+  background-color: #fafafa;
+}
+
+.responses-row:nth-child(even) {
+  background-color: #f0f0f0;
+}
+
+.responses-answer {
+  flex: 1;
+  font-weight: 500;
+}
