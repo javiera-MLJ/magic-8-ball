@@ -46,6 +46,6 @@ function registerUser(event) {
     message.textContent = "Account created successfully!";
 
     setTimeout(() => {
-        window.location.href = "./login.html";
+        window.location.href = "./index.html";
     }, 1000);
 }
