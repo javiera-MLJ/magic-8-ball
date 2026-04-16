@@ -1,3 +1,5 @@
+import { requireLogin, loadUserPanel } from "./auth.js";
+
 function loadHistory() {
     let history = JSON.parse(localStorage.getItem("history")) || [];
     const historyDiv = document.getElementById("history");
@@ -43,7 +45,7 @@ function loadHistory() {
         loadHistory();
     });
 
-    card.appendChild(delBtn);
+    action.appendChild(delBtn);
 
     card.appendChild(q);
     card.appendChild(a);
@@ -54,3 +56,5 @@ function loadHistory() {
     });
 }
 document.addEventListener("DOMContentLoaded", loadHistory);
+requireLogin();
+loadUserPanel();

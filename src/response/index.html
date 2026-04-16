@@ -5,12 +5,15 @@
     <title>Magic 8 Ball</title>
     <link rel="stylesheet" href="/css/style.css"/>
     <script type="module" src="/js/response.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Saira+Stencil+One&display=swap" rel="stylesheet">
 </head>
 <body>
 
 <nav class="main-nav">
     <a class="logo" href="/index.html">🔮 Magic 8 Ball</a>
-    <div class="user-info">User: Javiera | <a href="#">Login</a></div>
+    <div class="user-info" id="user-panel"></div>
 </nav>
 
 <nav class="sub-nav">
@@ -20,12 +23,13 @@
 </ul>
 </nav>
 
-<h2>Responses</h2>
+<h1>Responses</h1>
 <div id="responses"></div>
 
 <div class="response-input">
-    <input type="text" id="response" placeholder="Add a new answer to your list." />
-    <button onclick="addResponses()">Add</button>
+    <input id="response" type="text" placeholder="Write a response">
+<button id="add-btn">Add</button>
+<div id="responses"></div>
 </div>
 
 <footer>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Magic 8 Ball</title>
+    <link rel="stylesheet" href="/css/style.css"/>
+    <script type="module" src="/js/login.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Saira+Stencil+One&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="main-nav">
+    <a class="logo" href="/index.html">🔮 Magic 8 Ball</a>
+    <div class="user-info" id="user-panel"></div>
+</nav>
+
+<nav class="sub-nav">
+<ul>
+    <li><a href="/history/index.html">History</a></li>
+    <li><a href="/response/index.html">Responses</a></li>
+</ul>
+</nav>
+
+<main class="auth-container">
+  <section class="auth-card">
+    <h1>🔮 Magic Ball</h1>
+    <h2>Login</h2>
+    <p class="auth-subtitle">Enter your account to continue</p>
+    <form id="login-form">
+      <div class="input-group">
+        <label for="email">Email</label><input type="email" id="email" placeholder="you@example.com" required/>
+      </div>
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input 
+          type="password" 
+          id="password" 
+          placeholder="********" 
+          required
+        />
+      </div>
+      <button type="submit" class="auth-btn">Login</button>
+    </form>
+    <p id="message" class="message"></p>
+    <p class="auth-link">
+      Don't have an account?
+      <a href="./register.html">Create one</a>
+    </p>
+  </section>
+</main>
+
+<footer>
+    ©2026 Magic 8 Ball | Demo
+</footer>
+
+</body>
+</html>

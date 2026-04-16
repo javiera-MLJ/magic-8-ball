@@ -1,11 +1,45 @@
 body {
-  font-family: Arial, sans-serif;
-  text-align: center;
   margin: 0;
-  background: #f4f4f4;
+  min-height: 100vh;
+  background: url('/images/font.jpg') center / cover no-repeat;
 }
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(6, 11, 58, 0.45);
+  z-index: -1;
+}
+
+h1, h2, a, .logo {
+  font-family: 'Saira Stencil One', sans-serif;
+  letter-spacing: 1px;
+}
+
+h1 {
+  font-size: 3rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+.logo {
+  font-size: 1.6rem;
+}
+
+a {
+  font-size: 1.6rem;
+  padding: 0 0.5rem
+}
+
+p, label, input, button, div {
+  font-family: 'Open Sans', sans-serif;
+}
+
 nav {
-  background: #333;
+  background: #040c38;
   color: #fff;
   padding: 1rem;
   display: flex;
@@ -17,7 +51,7 @@ nav .user-info {
 }
 
 .main-nav {
-  background-color: #222;
+  background-color: #080c38;
   padding: 10px;
 }
 
@@ -33,7 +67,7 @@ nav .user-info {
 }
 
 .sub-nav {
-  background-color: #444;
+  background-color: #1b1c6b;
   padding: 8px;
 }
 
@@ -51,35 +85,70 @@ nav .user-info {
   color: #fff;
 }
 .container {
-  max-width: 800px;
-  margin: 2rem auto;
-  background: #fff;
+  max-width: 1100px;
+  width: min(92%, 1100px);
+  margin: 3rem auto;
+  background: rgba(255, 255, 255, 0.185);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   padding: 2rem;
-  border-radius: 10px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.28);
 }
+
 .suggestions, .history, .answers {
-  margin-bottom: 1.5rem;
+  margin-bottom: 0.5rem;
   text-align: left;
 }
+
 .magic-ball {
-  width: 200px;
-  height: 200px;
-  margin: 2rem auto;
+  width: 500px;
+  height: 500px;
   border-radius: 50%;
-  background: radial-gradient(circle at 30% 30%, #000, #333);
+  background: black;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #fff;
-  font-size: 2rem;
-  font-weight: bold;
+  margin: 20px auto;
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
 }
+
+#magic-ball .center {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: white;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  transition: background 0.5s ease, color 0.5s ease;
+  cursor:pointer
+}
+
+.number8 {
+  font-size: 8rem;
+}
+
+#magic-ball .center.active {
+  background: #180327;
+  color: white;
+}
+
+.suggestions {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 1.3rem; 
+  color: #201e1e;
+}
+
 .question-input {
   margin-top: 1rem;
 }
 footer {
-  background: #333;
+  background: #1b1c6b;
   color: #fff;
   padding: 1rem;
   margin-top: 2rem;
@@ -95,13 +164,12 @@ footer {
   grid-template-columns: 2fr 1fr 1fr 0.5fr;
   gap: 10px;
   padding: 8px;
-  border: 1px solid #ccc;
   border-radius: 6px;
 }
 
 
 .history-header {
-  background-color: #333;
+  background-color: #1b1c6b;
   color: #fff;
   font-weight: bold;
 }
@@ -168,4 +236,19 @@ footer {
 .responses-answer {
   flex: 1;
   font-weight: 500;
+}
+
+#user-panel {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  align-items: center;
+  margin: 1rem;
+}
+
+#logout-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
 }
