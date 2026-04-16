@@ -9,6 +9,11 @@ function registerUser(event) {
     const username = document.getElementById("username").value.trim();
     const email = document.getElementById("email").value.trim();
     const password = document.getElementById("password").value.trim();
+    const age = document.getElementById("age").value.trim();
+    const favoriteColor = document.getElementById("favoriteColor").value.trim();
+    const zodiacSign = document.getElementById("zodiacSign").value.trim();
+    const questionCategory = document.getElementById("questionCategory").value;
+    const theme = document.getElementById("theme").value;
 
     let users = JSON.parse(localStorage.getItem("users")) || [];
 
@@ -24,7 +29,14 @@ function registerUser(event) {
         username,
         email,
         password,
-        createdAt: new Date().toISOString()
+        age,
+        favoriteColor,
+        zodiacSign,
+        questionCategory,
+        theme,
+        createdAt: new Date().toISOString(),
+        lastLogin: null,
+        historyCount: 0
     };
 
     users.push(newUser);

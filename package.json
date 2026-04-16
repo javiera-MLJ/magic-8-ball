@@ -19,7 +19,7 @@
     "build": "vite build --emptyOutDir",
     "lint": "eslint *.js src/**/*.js",
     "format": "prettier --ignore-path ./.gitignore --write \"./**/*.{html,json,js,ts,css}\"",
-    "test": "jest",
+    "test": "jest --passWithNoTests",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^8.57.1",
-    "eslint": "^8.57.1",
+    "eslint": "^10.2.0",
     "globals": "^17.5.0"
   }
 }

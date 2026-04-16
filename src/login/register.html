@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Magic 8 Ball</title>
     <link rel="stylesheet" href="/css/style.css"/>
     <script type="module" src="/js/register.js"></script>
@@ -24,31 +25,75 @@
 </nav>
 
 <main class="auth-container">
-  <section class="auth-card">
-    <h1>🔮 Magic Ball</h1>
-    <h2>Create Account</h2>
+    <div class="container">
+        <h1>🔮 Magic Ball</h1>
+        <h2>Create Account</h2>
+        
+        <form id="register-form">
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Choose a username" required>
+            </div>
 
-    <form id="register-form">
-      <input type="text" id="username" placeholder="Username" required>
-      <input type="email" id="email" placeholder="Email" required>
-      <input type="password" id="password" placeholder="Password" required>
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="you@example.com" required>
+            </div>
 
-      <button type="submit" class="auth-btn">Register</button>
-    </form>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Create a password" required>
+            </div>
 
-    <p id="message"></p>
+            <div class="input-group">
+              <label for="age">Age</label>
+              <input type="number" id="age" placeholder="Your age" required>
+            </div>
 
-    <p>
-      Already have an account?
-      <a href="./login.html">Login</a>
-    </p>
-  </section>
+            <div class="input-group">
+              <label for="favoriteColor">Favorite Color</label>
+              <input type="text" id="favoriteColor" placeholder="Blue" required>
+            </div>
+
+            <div class="input-group">
+              <label for="zodiacSign">Zodiac Sign</label>
+              <input type="text" id="zodiacSign" placeholder="Leo" required>
+            </div>
+
+            <div class="input-group">
+              <label for="questionCategory">Favorite Question Type</label>
+              <select id="questionCategory" required>
+                <option value="">Select one</option>
+                <option value="love">Love</option>
+                <option value="money">Money</option>
+                <option value="future">Future</option>
+                <option value="work">Work</option>
+              </select>
+            </div>
+
+            <div class="input-group">
+              <label for="theme">Theme</label>
+              <select id="theme" required>
+                <option value="">Select one</option>
+                <option value="mystic">Mystic</option>
+                <option value="classic">Classic</option>
+                <option value="galaxy">Galaxy</option>
+              </select>
+            </div>
+
+            <button type="submit" class="auth-btn">Register</button>
+        </form>
+
+        <p id="message"></p>
+        <p class="auth-link">
+            Already have an account?
+            <a href="./index.html">Login</a>
+        </p>
+    </div>
 </main>
 
-</body>
-</html>
 <footer>
-    ©2026 Magic 8 Ball | Demo
+    ©2026 Magic 8 Ball | javiera lorca - WDD330
 </footer>
 
 </body>

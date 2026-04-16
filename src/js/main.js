@@ -26,6 +26,12 @@ async function askQuestion() {
             : dataYesNo.answer;
 
         answerDiv.classList.add("active");
+        ball.classList.remove("shaking");
+        void ball.offsetWidth;
+        ball.classList.add("shaking");
+        setTimeout(() => {
+            ball.classList.remove("shaking");
+        }, 900);
         answerDiv.textContent = finalAnswer.toUpperCase();
 
         const resQuote = await fetch("https://dummyjson.com/quotes/random");

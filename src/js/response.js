@@ -7,20 +7,19 @@ function loadResponses() {
     responsesDiv.innerHTML = "";
 
     const header = document.createElement("div");
-    header.classList.add("responses-header");
+    header.classList.add("responses-header", "responses-card");
     header.innerHTML = `
-        <div class="responses-answer"><strong>Responses</strong></div>
-        <div class="history-action"><strong>Action</strong></div>
+        <div class="responses-answer"><strong>Response</strong></div>
+        <div class="responses-action"><strong>Action</strong></div>
     `;
     responsesDiv.appendChild(header);
 
     responses.forEach((resp, index) => {
         const row = document.createElement("div");
-        row.classList.add("responses-row");
+        row.classList.add("responses-row", "responses-card");
         row.innerHTML = `
             <div class="responses-answer">${resp}</div>
         `;
-
         const action = document.createElement("div");
         action.classList.add("responses-action");
 
@@ -76,5 +75,6 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     });
 });
+
 requireLogin();
 loadUserPanel();

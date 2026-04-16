@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Magic 8 Ball</title>
     <link rel="stylesheet" href="/css/style.css"/>
     <script type="module" src="/js/login.js"></script>
@@ -24,35 +25,35 @@
 </nav>
 
 <main class="auth-container">
-  <section class="auth-card">
-    <h1>🔮 Magic Ball</h1>
-    <h2>Login</h2>
-    <p class="auth-subtitle">Enter your account to continue</p>
-    <form id="login-form">
-      <div class="input-group">
-        <label for="email">Email</label><input type="email" id="email" placeholder="you@example.com" required/>
-      </div>
-      <div class="input-group">
-        <label for="password">Password</label>
-        <input 
-          type="password" 
-          id="password" 
-          placeholder="********" 
-          required
-        />
-      </div>
-      <button type="submit" class="auth-btn">Login</button>
-    </form>
-    <p id="message" class="message"></p>
-    <p class="auth-link">
-      Don't have an account?
-      <a href="./register.html">Create one</a>
-    </p>
-  </section>
+    <div class="container">
+        <h1>🔮 Magic Ball</h1>
+        <h2>Login</h2>
+        <p class="auth-subtitle">Enter your account to continue</p>
+        <form id="login-form">
+          <div class="input-group">
+            <label for="email">Email</label><input type="email" id="email" placeholder="you@example.com" required/>
+          </div>
+          <div class="input-group">
+            <label for="password">Password</label>
+            <input 
+              type="password" 
+              id="password" 
+              placeholder="********" 
+              required
+            />
+          </div>
+          <button type="submit" class="auth-btn">Login</button>
+        </form>
+        <p id="message" class="message"></p>
+        <p class="auth-link">
+          Don't have an account?
+          <a href="./register.html">Create one</a>
+        </p>
+  </div>
 </main>
 
 <footer>
-    ©2026 Magic 8 Ball | Demo
+    ©2026 Magic 8 Ball | javiera lorca - WDD330
 </footer>
 
 </body>

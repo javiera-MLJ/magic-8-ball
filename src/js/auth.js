@@ -23,7 +23,7 @@ export function loadUserPanel() {
 
     if (user) {
         panel.innerHTML = `
-            User: ${user.username} |
+            User: ${user.username}${user.theme ? ` | Theme: ${user.theme}` : ""}
             <a href="#" id="logout-link">Logout</a>
         `;
 

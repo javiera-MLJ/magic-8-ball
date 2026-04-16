@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Magic 8 Ball</title>
     <link rel="stylesheet" href="/css/style.css"/>
     <script type="module" src="/js/response.js"></script>
@@ -23,17 +24,18 @@
 </ul>
 </nav>
 
-<h1>Responses</h1>
-<div id="responses"></div>
+<div class="container responses-page">
+    <h2>Responses</h2>
 
-<div class="response-input">
-    <input id="response" type="text" placeholder="Write a response">
-<button id="add-btn">Add</button>
-<div id="responses"></div>
+    <div class="response-input">
+        <input id="response" type="text" placeholder="Write a response">
+        <button id="add-btn" class="auth-btn" type="button">Add</button>
+    </div>
+
+    <div id="responses"></div>
 </div>
-
 <footer>
-    ©2026 Magic 8 Ball | Demo
+    ©2026 Magic 8 Ball | javiera lorca - WDD330
 </footer>
 
 </body>
