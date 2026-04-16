@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^8.57.1",
-    "eslint": "^10.2.0",
+    "eslint": "^9.39.0",
     "globals": "^17.5.0"
   }
 }
